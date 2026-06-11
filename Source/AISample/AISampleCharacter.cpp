@@ -1,4 +1,4 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
+﻿// Copyright Epic Games, Inc. All Rights Reserved.
 
 #include "AISampleCharacter.h"
 #include "Engine/LocalPlayer.h"
@@ -48,6 +48,7 @@ AAISampleCharacter::AAISampleCharacter()
 
 	// Note: The skeletal mesh and anim blueprint references on the Mesh component (inherited from Character) 
 	// are set in the derived blueprint asset named ThirdPersonCharacter (to avoid direct content references in C++)
+
 }
 
 void AAISampleCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
